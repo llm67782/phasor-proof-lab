@@ -1,0 +1,14 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {solve} from '../src/solver.mjs';
+const a={R_ohm:10,L_henry:.1,C_farad:.0001,frequency_hz:60,voltage_rms:24,phase_deg:0};const near=(x,y)=>assert.ok(Math.abs(x-y)<1e-8,`${x} != ${y}`);const close=a=>a.forEach(n=>near(n,0));
+test('series impedance from independent formula, current and voltage closure',()=>{let q=solve('series',a),w=2*Math.PI*60,X=w*.1-1/(w*.0001),d=100+X*X;near(q.impedance[0],10);near(q.impedance[1],X);near(q.current[0],240/d);near(q.current[1],-24*X/d);close(q.residual)});
+test('parallel independent admittance and KCL',()=>{let q=solve('parallel',a),w=2*Math.PI*60,b=w*.0001-1/(w*.1);near(q.current[0],2.4);near(q.current[1],24*b);close(q.residual)});
+test('inductive current lags',()=>assert.ok(solve('series',a).current_phase_deg<0));
+test('capacitive series current leads',()=>assert.ok(solve('series',{...a,frequency_hz:10}).current_phase_deg>0));
+test('series resonance',()=>near(solve('series',{...a,frequency_hz:1/(2*Math.PI*Math.sqrt(a.L_henry*a.C_farad))}).impedance[1],0));
+test('zero voltage has undefined current phase',()=>assert.equal(solve('series',{...a,voltage_rms:0}).current_phase_deg,null));
+test('phase reference rotates source voltage',()=>{let q=solve('series',{...a,phase_deg:90});near(q.voltage[0],0);near(q.voltage[1],24)});
+test('active power nonnegative/passivity',()=>assert.ok(solve('parallel',a).complex_power_W_var[0]>=0));
+for(const [name,value] of [['frequency_hz',0],['frequency_hz','60'],['R_ohm',-1],['C_farad',Infinity],['phase_deg',NaN],['voltage_rms',-1]])test('reject '+name+' '+String(value),()=>assert.throws(()=>solve('series',{...a,[name]:value})));
+test('reject missing unit',()=>{let {frequency_hz,...x}=a;assert.throws(()=>solve('series',x))});test('reject extra ambiguous units',()=>assert.throws(()=>solve('series',{...a,frequency_rad_s:60})));test('reject unknown topology',()=>assert.throws(()=>solve('mixed',a)));
+test('Hz-as-rad/s negative control changes computed impedance sign',()=>{const wrongX=60*a.L_henry-1/(60*a.C_farad);assert.ok(wrongX<0);assert.ok(solve('series',a).impedance[1]>0)});
+test('capacitance sign negative control changes impedance',()=>{const w=2*Math.PI*60,wrong=w*a.L_henry+1/(w*a.C_farad);assert.ok(Math.abs(wrong-solve('series',a).impedance[1])>50)});
