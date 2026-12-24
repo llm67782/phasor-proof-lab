@@ -1,0 +1,2 @@
+import {readFileSync} from 'node:fs';import {solve} from './solver.mjs';
+const cases=JSON.parse(readFileSync(new URL('../fixtures/cases.json',import.meta.url),'utf8'));for(const c of cases){let result,err;try{result=solve(c.topology,c.input)}catch(e){err=e}if(c.reject){if(!err)throw Error('Invalid case incorrectly accepted: '+c.id);console.log(JSON.stringify({id:c.id,query:c.query,rejected:true,reason:err.message}));continue;}if(err)throw err;console.log(JSON.stringify({id:c.id,query:c.query,result}));}
