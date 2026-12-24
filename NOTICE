@@ -1,0 +1,2 @@
+Phasor Proof Lab — original synthetic educational demo, AI-assisted. Apache-2.0.
+The stdio smoke helper is adapted from HiveForensics-AI/knolo-core examples/pack-share/smoke.mjs at commit 386962ea771253944ed2f33ac99b098270770d76; see vendor/knolo/LICENSE and NOTICE for attribution. The original upstream example is kept verbatim. Changes: use published pinned executables and candidate synthetic query set, retain official stdio initialization, request/reply parsing, timeout and cleanup helpers. No claim of upstream affiliation.
