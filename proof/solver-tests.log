@@ -1,0 +1,27 @@
+✔ series impedance from independent formula, current and voltage closure (2.345201ms)
+✔ parallel independent admittance and KCL (0.387394ms)
+✔ inductive current lags (0.192181ms)
+✔ capacitive series current leads (0.45712ms)
+✔ series resonance (0.630694ms)
+✔ zero voltage has undefined current phase (0.538078ms)
+✔ phase reference rotates source voltage (0.243942ms)
+✔ active power nonnegative/passivity (0.252244ms)
+✔ reject frequency_hz 0 (0.497201ms)
+✔ reject frequency_hz 60 (0.329057ms)
+✔ reject R_ohm -1 (0.206447ms)
+✔ reject C_farad Infinity (0.116ms)
+✔ reject phase_deg NaN (0.08645ms)
+✔ reject voltage_rms -1 (0.078911ms)
+✔ reject missing unit (0.138681ms)
+✔ reject extra ambiguous units (0.112922ms)
+✔ reject unknown topology (0.172025ms)
+✔ Hz-as-rad/s negative control changes computed impedance sign (0.476675ms)
+✔ capacitance sign negative control changes impedance (0.338664ms)
+ℹ tests 19
+ℹ suites 0
+ℹ pass 19
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 256.663066

@@ -1,0 +1,1 @@
+one byte flipped; verify exit=1; cite exit=1; cite stdout bytes=0; cite output absent

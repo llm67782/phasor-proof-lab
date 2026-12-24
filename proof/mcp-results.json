@@ -1,0 +1,146 @@
+[
+  {
+    "id": "series-inductive",
+    "query": "RLC_SERIES_RULE",
+    "receiptId": "qr_53d36877f0184f378f7272ff",
+    "hit": {
+      "imageId": "skills",
+      "objectId": "sha256-6ab8f190e0600bc1d652e691979d716f1e1b2cf97034265e78d26687bc41d01e",
+      "kind": "chunk",
+      "excerpt": "source: skills/series-rlc/SKILL.md\nlocator: lines 5-8\n\n# RLC_SERIES_RULE — 串联阻抗\nWith cosine-reference RMS phasors and exp(+jωt), ω = 2πf, Z_R = R, Z_L = jωL, Z_C = −j/(ωC). Add impedances in series: Z = R+j(ωL−1/(ωC)). I=V/Z. Positive imaginary impedance means current lags voltage, negative means current leads. This is an ideal linear steady-state model; not a measurement or a transient model.\n采用余弦参考及有效值相量，串联阻抗相加。频率 f 以 Hz 输入，角频率 ω=2πf。电感虚部正、电容虚部负。",
+      "start": 0,
+      "end": 559,
+      "stateRoot": "sha256-1a7df989aa43990b11645d0a14900dbc3075bdfd4bef2eb4ad4f84f449625362",
+      "planRoot": "sha256-be4285c01ec7c21709e42ba8fc795bb0a62c58f8bbc4482be7b820d22637b317",
+      "resultRoot": "sha256-d569e88844d9cc6b4e0e8984c0381067de787c68fd84ad35e6cfdbc6c5669642",
+      "receiptId": "qr_53d36877f0184f378f7272ff",
+      "match": "all"
+    },
+    "loaded": {
+      "imageId": "skills",
+      "objectId": "sha256-6ab8f190e0600bc1d652e691979d716f1e1b2cf97034265e78d26687bc41d01e",
+      "kind": "chunk",
+      "content": "source: skills/series-rlc/SKILL.md\nlocator: lines 5-8\n\n# RLC_SERIES_RULE — 串联阻抗\nWith cosine-reference RMS phasors and exp(+jωt), ω = 2πf, Z_R = R, Z_L = jωL, Z_C = −j/(ωC). Add impedances in series: Z = R+j(ωL−1/(ωC)). I=V/Z. Positive imaginary impedance means current lags voltage, negative means current leads. This is an ideal linear steady-state model; not a measurement or a transient model.\n采用余弦参考及有效值相量，串联阻抗相加。频率 f 以 Hz 输入，角频率 ω=2πf。电感虚部正、电容虚部负。",
+      "start": 0,
+      "end": 559,
+      "stateRoot": "sha256-1a7df989aa43990b11645d0a14900dbc3075bdfd4bef2eb4ad4f84f449625362"
+    },
+    "verified": {
+      "results": [
+        {
+          "imageId": "skills",
+          "byteSha256": "5784a158e3e45067a4363331ada915312136211afbf81efc967a2efca3079687",
+          "stateRoot": "sha256-1a7df989aa43990b11645d0a14900dbc3075bdfd4bef2eb4ad4f84f449625362",
+          "commitDigest": "sha256-9f733ce5e01722d2cfcc0e7aae7942f8f095c8b59e545ce6e06cda6a8b085f72",
+          "valid": true
+        }
+      ]
+    },
+    "status": {
+      "mounts": [
+        {
+          "imageId": "skills",
+          "stateRoot": "sha256-1a7df989aa43990b11645d0a14900dbc3075bdfd4bef2eb4ad4f84f449625362",
+          "source": "local",
+          "status": "ready"
+        }
+      ]
+    }
+  },
+  {
+    "id": "parallel-capacitive",
+    "query": "RLC_PARALLEL_RULE",
+    "receiptId": "qr_114cb3c6899144d389f7fede",
+    "hit": {
+      "imageId": "skills",
+      "objectId": "sha256-cc772e688e818746b2f0aee1642a1ff9572c111b7ed13c1f244941922a194c6e",
+      "kind": "chunk",
+      "excerpt": "source: skills/parallel-rlc/SKILL.md\nlocator: lines 5-8\n\n# RLC_PARALLEL_RULE — 并联导纳\nY=1/R + 1/(jωL) + jωC = 1/R+j(ωC−1/(ωL)). Z=1/Y. For each branch, I=VY; sum complex branch currents, not magnitudes. Positive imaginary admittance means source current leads. For a passive finite positive R, L, C and positive f, R anchors real admittance above zero.\n并联电路导纳相加，电流按复数求和。不可直接相加电流的幅值。",
+      "start": 0,
+      "end": 454,
+      "stateRoot": "sha256-1a7df989aa43990b11645d0a14900dbc3075bdfd4bef2eb4ad4f84f449625362",
+      "planRoot": "sha256-df77c5820fe05ca2646e91ad9e15aad2d6122d00e10ddcdb97e01dc32f936387",
+      "resultRoot": "sha256-a5200a0690ddc271aef4fe742d4d123962a5e3ad18d66e46b7acb057f1de2d92",
+      "receiptId": "qr_114cb3c6899144d389f7fede",
+      "match": "all"
+    },
+    "loaded": {
+      "imageId": "skills",
+      "objectId": "sha256-cc772e688e818746b2f0aee1642a1ff9572c111b7ed13c1f244941922a194c6e",
+      "kind": "chunk",
+      "content": "source: skills/parallel-rlc/SKILL.md\nlocator: lines 5-8\n\n# RLC_PARALLEL_RULE — 并联导纳\nY=1/R + 1/(jωL) + jωC = 1/R+j(ωC−1/(ωL)). Z=1/Y. For each branch, I=VY; sum complex branch currents, not magnitudes. Positive imaginary admittance means source current leads. For a passive finite positive R, L, C and positive f, R anchors real admittance above zero.\n并联电路导纳相加，电流按复数求和。不可直接相加电流的幅值。",
+      "start": 0,
+      "end": 454,
+      "stateRoot": "sha256-1a7df989aa43990b11645d0a14900dbc3075bdfd4bef2eb4ad4f84f449625362"
+    },
+    "verified": {
+      "results": [
+        {
+          "imageId": "skills",
+          "byteSha256": "5784a158e3e45067a4363331ada915312136211afbf81efc967a2efca3079687",
+          "stateRoot": "sha256-1a7df989aa43990b11645d0a14900dbc3075bdfd4bef2eb4ad4f84f449625362",
+          "commitDigest": "sha256-9f733ce5e01722d2cfcc0e7aae7942f8f095c8b59e545ce6e06cda6a8b085f72",
+          "valid": true
+        }
+      ]
+    },
+    "status": {
+      "mounts": [
+        {
+          "imageId": "skills",
+          "stateRoot": "sha256-1a7df989aa43990b11645d0a14900dbc3075bdfd4bef2eb4ad4f84f449625362",
+          "source": "local",
+          "status": "ready"
+        }
+      ]
+    }
+  },
+  {
+    "id": "reject-ambiguous",
+    "query": "RLC_INPUT_RULE",
+    "receiptId": "qr_17e45d975e7c475a938752bf",
+    "hit": {
+      "imageId": "skills",
+      "objectId": "sha256-7325277d60045757ebb953c6fa1f5e94de14ac297158394755c3aed48632cf9a",
+      "kind": "chunk",
+      "excerpt": "source: skills/input-validation/SKILL.md\nlocator: lines 5-8\n\n# RLC_INPUT_RULE — 输入约束\nRequire finite numeric R_ohm, L_henry, C_farad, frequency_hz, voltage_rms and phase_deg. R,L,C,f must be strictly positive; voltage magnitude must be nonnegative. No silent unit conversion or assumed phase. Reject absent, extra, string-valued, non-finite, or non-positive required values and unrepresentable computed results. These examples use ideal passive networks, not real hardware design or safety limits.\n仅接受明确单位、有限数字与严格正值 R/L/C/f。电压幅值非负，异常值拒绝，不猜测单位。",
+      "start": 0,
+      "end": 626,
+      "stateRoot": "sha256-1a7df989aa43990b11645d0a14900dbc3075bdfd4bef2eb4ad4f84f449625362",
+      "planRoot": "sha256-3b8c6f1080c8d8ddfcee751a5edddeab3c046befbd2e6e011ca5c58a0e8a6d81",
+      "resultRoot": "sha256-4cab972abe5dbaa44e0ac8ad955a7c0d3fca489a31a40b70e939f712f34180e9",
+      "receiptId": "qr_17e45d975e7c475a938752bf",
+      "match": "all"
+    },
+    "loaded": {
+      "imageId": "skills",
+      "objectId": "sha256-7325277d60045757ebb953c6fa1f5e94de14ac297158394755c3aed48632cf9a",
+      "kind": "chunk",
+      "content": "source: skills/input-validation/SKILL.md\nlocator: lines 5-8\n\n# RLC_INPUT_RULE — 输入约束\nRequire finite numeric R_ohm, L_henry, C_farad, frequency_hz, voltage_rms and phase_deg. R,L,C,f must be strictly positive; voltage magnitude must be nonnegative. No silent unit conversion or assumed phase. Reject absent, extra, string-valued, non-finite, or non-positive required values and unrepresentable computed results. These examples use ideal passive networks, not real hardware design or safety limits.\n仅接受明确单位、有限数字与严格正值 R/L/C/f。电压幅值非负，异常值拒绝，不猜测单位。",
+      "start": 0,
+      "end": 626,
+      "stateRoot": "sha256-1a7df989aa43990b11645d0a14900dbc3075bdfd4bef2eb4ad4f84f449625362"
+    },
+    "verified": {
+      "results": [
+        {
+          "imageId": "skills",
+          "byteSha256": "5784a158e3e45067a4363331ada915312136211afbf81efc967a2efca3079687",
+          "stateRoot": "sha256-1a7df989aa43990b11645d0a14900dbc3075bdfd4bef2eb4ad4f84f449625362",
+          "commitDigest": "sha256-9f733ce5e01722d2cfcc0e7aae7942f8f095c8b59e545ce6e06cda6a8b085f72",
+          "valid": true
+        }
+      ]
+    },
+    "status": {
+      "mounts": [
+        {
+          "imageId": "skills",
+          "stateRoot": "sha256-1a7df989aa43990b11645d0a14900dbc3075bdfd4bef2eb4ad4f84f449625362",
+          "source": "local",
+          "status": "ready"
+        }
+      ]
+    }
+  }
+]
